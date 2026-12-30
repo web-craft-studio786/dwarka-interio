@@ -1,0 +1,518 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwarka Interio | Modular Kitchen & Interior Designer in Rudrapur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1F2421;
+      --accent: #C58F4B;
+      --accent-dark: #A67335;
+      --bg: #FAF8F5;
+      --card: #FFFFFF;
+      --text: #2C2C2C;
+      --muted: #666666;
+      --whatsapp: #25D366;
+      --border: #EAE4DA;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header / Navbar */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 14px 20px;
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(22, 26, 24, 0.72), rgba(22, 26, 24, 0.78)),
+                  url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 84px 20px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(197, 143, 75, 0.22);
+      border: 1px solid var(--accent);
+      color: #F4D8B1;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
+    }
+
+    .hero h1 {
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #E5E5E5;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.2s, opacity 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #0B2B18;
+    }
+
+    .btn-gold {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* Section Base */
+    section {
+      padding: 64px 20px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 42px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Services Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .icon-box {
+      width: 46px;
+      height: 46px;
+      background: #F7F1E8;
+      color: var(--accent-dark);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Gallery */
+    .gallery-section {
+      background: #fff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 12px 16px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--primary);
+    }
+
+    /* Quote Form */
+    .quote-box {
+      background: var(--primary);
+      color: #fff;
+      border-radius: 16px;
+      padding: 36px 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      align-items: center;
+    }
+
+    .quote-box h2 {
+      color: #fff;
+      font-size: 1.9rem;
+      margin-bottom: 12px;
+    }
+
+    .quote-box p {
+      color: #D1D5DB;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .info-line {
+      margin-bottom: 10px;
+      font-size: 0.94rem;
+      color: #F3F4F6;
+    }
+
+    form {
+      background: #fff;
+      color: var(--text);
+      padding: 24px;
+      border-radius: 12px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    input, select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #D8D2C8;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .full-btn {
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      background: #161A18;
+      color: #A3A3A3;
+      font-size: 0.86rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    /* Sticky Mobile Bar */
+    .floating-wa {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: var(--whatsapp);
+      color: #0B2B18;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      z-index: 99;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Dwarka <span>Interio</span></div>
+      <a href="#quote" class="nav-cta">Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="badge">Rudrapur's Trusted Kitchen & Interior Experts</div>
+      <h1>Modern Modular Kitchens & Home Interiors</h1>
+      <p>Custom modular kitchens, kitchen renovation, PVC panels, toughened glass & complete interior design in Rudrapur, Uttarakhand.</p>
+      <div class="btn-group">
+        <a class="btn btn-whatsapp" href="https://wa.me/919045094000?text=Hi%20Dwarka%20Interio%2C%20I%20want%20to%20book%20a%20free%20site%20visit%20and%20quote%20for%20my%20home%20in%20Rudrapur." target="_blank">
+          Chat on WhatsApp
+        </a>
+        <a class="btn btn-gold" href="tel:+919045094000">
+          Call 090450 94000
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Core Services</h2>
+        <p>Quality materials, neat finishing, and on-time installation tailored to your home and budget.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="icon-box">🍳</div>
+          <h3>Modular Kitchen Dealer</h3>
+          <p>L-shape, U-shape, straight, and island kitchens with smart storage baskets, soft-close channels, and durable finishes.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">🛠️</div>
+          <h3>Kitchen Renovation</h3>
+          <p>Upgrade your old kitchen into a clean, modern, and easy-to-maintain cooking space without unnecessary hassle.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">🧱</div>
+          <h3>PVC Panel Work</h3>
+          <p>Waterproof and termite-resistant PVC wall & ceiling panels for living rooms, bedrooms, and damp-prone walls.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">✨</div>
+          <h3>Interior Designing</h3>
+          <p>Complete home interior planning, wardrobes, TV units, and custom woodwork designed for everyday comfort.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">🪟</div>
+          <h3>Toughened Glass</h3>
+          <p>Strong and sleek toughened glass partitions, shower enclosures, railings, and kitchen backsplash fittings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Design Inspirations</h2>
+        <p>Preview styles we can customize for your space. Final photos of your completed projects can be added here.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80" alt="Modern Modular Kitchen">
+          <div class="gallery-caption">Modern L-Shape Modular Kitchen</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=80" alt="Kitchen Renovation">
+          <div class="gallery-caption">Contemporary Kitchen Cabinets</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Interior Design">
+          <div class="gallery-caption">Living Room & Wall Paneling</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote & Contact -->
+  <section id="quote">
+    <div class="container">
+      <div class="quote-box">
+        <div>
+          <h2>Get a Free Site Visit & Estimate</h2>
+          <p>Planning a new modular kitchen or renovation? Share your requirement and our team will connect with you on WhatsApp.</p>
+          <div class="info-line"><strong>📍 Address:</strong> Agarwal Dharamshala Gali, near Hotel Midtown, Rudrapur, Uttarakhand 263153</div>
+          <div class="info-line"><strong>📞 Phone:</strong> +91 90450 94000</div>
+          <div class="info-line"><strong>🕒 Consultation:</strong> Book a quick call or showroom visit</div>
+        </div>
+
+        <form onsubmit="sendWhatsAppQuote(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service">
+              <option value="Modular Kitchen">Modular Kitchen</option>
+              <option value="Kitchen Renovation">Kitchen Renovation</option>
+              <option value="PVC Panel">PVC Panel</option>
+              <option value="Interior Design">Interior Design</option>
+              <option value="Toughened Glass">Toughened Glass</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="area">Area / Location in Rudrapur</label>
+            <input type="text" id="area" placeholder="e.g., Awas Vikas, Civil Lines" required />
+          </div>
+          <button type="submit" class="btn btn-whatsapp full-btn">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Dwarka Interio (Modular Kitchen Dealer)</strong> — Rudrapur, Uttarakhand</p>
+    <p style="margin-top:6px;">Website Preview built by Webcraft Studio</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="floating-wa" href="https://wa.me/919045094000?text=Hi%20Dwarka%20Interio%2C%20I%20would%20like%20to%20inquire%20about%20a%20modular%20kitchen%20%2F%20interior%20work." target="_blank">
+    💬 WhatsApp Us
+  </a>
+
+  <script>
+    function sendWhatsAppQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const service = document.getElementById('service').value;
+      const area = document.getElementById('area').value.trim();
+
+      const msg = `Hi Dwarka Interio, my name is ${name}. I need a quote for ${service} at ${area}, Rudrapur. Please share details for a free site visit.`;
+      const url = `https://wa.me/919045094000?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
